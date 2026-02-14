@@ -1,2 +1,40 @@
 @import 'vars'; // _vars (settings)
 @import 'base'; // _base (defaults)
+
+// Floating Flowers Animation
+#flowers-container {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	pointer-events: none;
+	z-index: 999;
+}
+
+.flower {
+	position: absolute;
+	width: 40px;
+	height: 40px;
+	pointer-events: none;
+	opacity: 0.85;
+	filter: drop-shadow(0 2px 8px rgba(0,0,0,0.2));
+	animation: float-flower 8s linear infinite;
+}
+
+@keyframes float-flower {
+	0% {
+		transform: translateY(0) scale(1) rotate(0deg);
+		opacity: 0.85;
+	}
+	10% {
+		opacity: 1;
+	}
+	80% {
+		opacity: 1;
+	}
+	100% {
+		transform: translateY(-100vh) scale(1.1) rotate(360deg);
+		opacity: 0.5;
+	}
+}

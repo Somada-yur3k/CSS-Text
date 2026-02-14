@@ -9,7 +9,7 @@ $inter: 'Inter', sans-serif;
  * builder settings
  */
 $subject-image: url('../img/bg.jpg'); // image to potrait
-$black: #222; // background color
+$black: #220d0d; // background color
 $regular: 12px; // font size
 
 /**
@@ -17,6 +17,6 @@ $regular: 12px; // font size
  * defaults: brightness = 1, grayscale = 0, invert = 0 (colored result)
  * classic: brightness = 0.8, grayscale = 1, invert = 0 (black and white result)
  */
-$brigthness: 1;
-$grayscale: 0;
+$brigthness: 0.8;
+$grayscale: 1;
 $invert: 0; // it will convert the color of the image
